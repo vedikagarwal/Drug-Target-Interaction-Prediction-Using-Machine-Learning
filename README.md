@@ -5,7 +5,7 @@ This repository contains code, data, and molecular docking files for a machine l
  
 ## Final Report
 
-- [Drug Target Interaction Prediction Using Machine Learning (PDF)](https://docs.google.com/presentation/d/1PD5dX5WJ3FrnxU2-zjvIQcWOGQ6kb5vz/edit?usp=drive_link&ouid=109140940851852177774&rtpof=true&sd=true)
+- [Drug Target Interaction Prediction Using Machine Learning (PDF)](https://drive.google.com/file/d/1kTUfPhSrfLzYwq4gZWIu2-6ZjweeTnfV/view?usp=sharing)
 - [YouTube Video Link](https://youtu.be/9rEyzLjSJoE)
 - [Presentation Slides Link](https://docs.google.com/presentation/d/1PD5dX5WJ3FrnxU2-zjvIQcWOGQ6kb5vz/edit?usp=drive_link&ouid=109140940851852177774&rtpof=true&sd=true)
 
